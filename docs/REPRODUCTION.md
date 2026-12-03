@@ -21,7 +21,7 @@ A instalação de dependências pode usar rede. Após obtidos os arquivos e inst
 
 Para conferir os objetos publicados sem ajustar modelos, obtenha os dois datasets conforme [DATA.md](DATA.md), execute `release_tools validate`, `release_tools metrics`, a suíte `unittest` de `tests/` e `retrain_h2 --dry-run`. No pacote autossuficiente do notebook, `codigo/verificar_pacote.py` confere o manifesto e `unittest discover -s codigo -p 'testar*.py'` verifica insumos e resultados persistidos. Esses comandos não equivalem à execução integral do notebook.
 
-O comando `codigo/executar.py` do README e a opção **Run All** executam também ajustes didáticos de classificadores, transformações e seleção interna. Use-os quando esse escopo for desejado. A execução integral registrada antes da publicação é uma evidência histórica datada; a conferência posterior por hashes e testes não representa um novo Run All.
+O comando `codigo/executar.py` do README e a opção **Run All** executam também ajustes didáticos de classificadores, transformações e seleção interna. Use-os quando esse escopo for desejado. A execução integral registrada antes da publicação é uma evidência histórica datada; a conferência posterior por hashes e testes não representa um novo Run All. A [navegação por objetos digitais](DIGITAL_OBJECTS.md) distingue os produtos publicados, o suplemento e as dependências históricas.
 
 ## Dependências auxiliares históricas
 

@@ -6,7 +6,7 @@ Matheus T. de Paula; Pedro A. M. A. Filho; Robert Caetano.
 
 **English summary.** Reproducible research on wind curtailment in Bahia, Brazil, combining ONS operational records, INMET weather and SIGA/ANEEL geography (2022–2026). This release provides verified historical predictions, 24 final H2 models, frozen feature subsets and the approved self-contained teaching notebook. Results are retrospective; importance is not causal evidence.
 
-[Reprodução](docs/REPRODUCTION.md) · [Dados](docs/DATA.md) · [Protocolos](docs/PROTOCOLS.md) · [Publicação verificada](docs/PUBLICATION.md) · [Fontes e direitos](NOTICE.md) · [Citação](CITATION.cff)
+[Reprodução](docs/REPRODUCTION.md) · [Dados](docs/DATA.md) · [Objetos digitais e ciclo de vida](docs/DIGITAL_OBJECTS.md) · [Protocolos](docs/PROTOCOLS.md) · [Publicação verificada](docs/PUBLICATION.md) · [Fontes e direitos](NOTICE.md) · [Citação](CITATION.cff)
 
 Produtos publicados no Zenodo, versão **1.0.0**: [base observacional](https://doi.org/10.5281/zenodo.24549469), [atributos e experimentos](https://doi.org/10.5281/zenodo.24549473) e [software e notebook aprovado](https://doi.org/10.5281/zenodo.24549475). O código arquivado corresponde à [release v1.0.0](https://github.com/mtierro/pcs5787-wind-curtailment-bahia/releases/tag/v1.0.0), commit `633b50dfdbcd900c6c3481ad96517bc1b1e44b94`; atualizações posteriores da documentação em `main` não alteram essa versão.
 

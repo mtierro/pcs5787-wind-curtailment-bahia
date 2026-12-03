@@ -86,3 +86,7 @@ Cite o software e os datasets efetivamente utilizados. Autores de cada produto: 
 * Matheus T. de Paula; Pedro A. M. A. Filho; Robert Caetano. (2026). *Wind Curtailment Prediction in Bahia: Reproducible Software and Approved Scientific Notebook* (Version 1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.24549475](https://doi.org/10.5281/zenodo.24549475).
 
 Use [CITATION.cff](../CITATION.cff) para o software. Os registros preservam relações explícitas entre produtos: o Dataset 2 requer o Dataset 1, e os produtos se relacionam como suplementos. O crédito aos autores dos produtos não substitui a atribuição às três instituições de origem. Não há DOI de artigo associado nesta entrega.
+
+## Rascunho suplementar — 03/12/2026
+
+O quarto registro, DOI reservado `10.5281/zenodo.24789116`, documenta as etapas anteriores e a comunicação da pesquisa; consulte o [índice dos objetos digitais](DIGITAL_OBJECTS.md). Permanece não publicado. Após autorização, a publicação será direta, seguida de solicitação à comunidade; não há submissão nem aceitação presumida para esse rascunho. Os três depósitos existentes e a release v1.0.0 não foram alterados.

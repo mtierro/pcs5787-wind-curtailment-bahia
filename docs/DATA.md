@@ -28,3 +28,7 @@ Para arquivos já baixados ou disponibilizados localmente:
 A extração cria `data/observational` e `data/experiments`, sem sobrescrever uma pasta existente. Cada produto inclui README, dicionários, proveniência, avisos e manifesto. As duas bases são complementares; a projeção regional não equivale campo a campo à V2 integral de 177 colunas. O software evita duplicar dados no histórico Git.
 
 O notebook autossuficiente está nos ativos da [release v1.0.0](https://github.com/mtierro/pcs5787-wind-curtailment-bahia/releases/tag/v1.0.0) e é incluído explicitamente no único registro Zenodo de software. Não foi ativada integração automática GitHub–Zenodo para duplicar a versão. Os datasets e o software referenciam os demais por seus identificadores reais.
+
+## Documentação suplementar em preparação
+
+O [índice dos objetos digitais](DIGITAL_OBJECTS.md) relaciona o ciclo de vida aos três produtos publicados e ao dossiê suplementar, versão 1.0.0. O DOI `10.5281/zenodo.24789116` está reservado em rascunho não publicado; seu acesso público depende de autorização posterior.
