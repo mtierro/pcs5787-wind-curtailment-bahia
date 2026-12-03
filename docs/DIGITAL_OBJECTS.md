@@ -7,7 +7,7 @@ Este índice liga as etapas da pesquisa aos objetos que permitem examiná-las e 
 | D1 — Dataset observacional | [10.5281/zenodo.24549469](https://doi.org/10.5281/zenodo.24549469), publicado | Base região × hora, meteorologia estação × hora, dimensões, dicionários e qualidade |
 | D2 — Dataset experimental | [10.5281/zenodo.24549473](https://doi.org/10.5281/zenodo.24549473), publicado | Atributos, protocolos, modelos, previsões, SHAP, permutação, seleção e avaliação |
 | S — Software e notebook | [10.5281/zenodo.24549475](https://doi.org/10.5281/zenodo.24549475), publicado | Código da release v1.0.0 e pacote autossuficiente do notebook aprovado |
-| D4 — Dossiê suplementar | DOI reservado `10.5281/zenodo.24789116` — rascunho não publicado; acesso público pendente de autorização | Planejamento, proveniência, auditorias, ONS intermediário integral, EDA histórica e apresentação derivada com 26 slides/páginas |
+| D4 — Dossiê suplementar | [10.5281/zenodo.24789116](https://doi.org/10.5281/zenodo.24789116), publicado em 03/12/2026 | Planejamento, proveniência, auditorias, ONS intermediário integral, EDA histórica e apresentação derivada com 26 slides/páginas |
 
 Os caminhos abaixo são relativos à raiz interna de cada pacote: `observational/` em D1, `experiments/` em D2, `PCS5787_Projeto/` no notebook de S e `dossie_suplementar/` em D4. Os links de código apontam para este repositório; a versão científica arquivada está na [tag v1.0.0](https://github.com/mtierro/pcs5787-wind-curtailment-bahia/tree/v1.0.0).
 
@@ -22,7 +22,7 @@ Os caminhos abaixo são relativos à raiz interna de cada pacote: `observational
 | 7. Modelagem e validação | D2: `models/model_registry.json`, `evaluation/split_dates.csv`, `evaluation/split_membership.parquet` e `predictions/hypotheses.parquet`. Consultar [protocolos](PROTOCOLS.md); recalcular métricas com `release_tools metrics` e conferir inferência dos 24 modelos pela suíte pública. |
 | 8. SHAP, permutação e seleção | D2: `importance/`, `selection/`, `frozen/` e `evaluation/`; S: aprofundamento H2 do notebook. Conferir alinhamento das contribuições, rankings, datas e lista congelada; a política adaptativa não é validação direta da lista fixa. |
 | 9. Reprodutibilidade | D1/D2: manifestos internos. S: [ambiente](../requirements/reproduction.txt), [testes](../tests/test_release.py) e [níveis de reprodução](REPRODUCTION.md). D4: `GUIA_REPRODUCAO.md` e `MANIFEST.sha256`. Distinguir validação sem treino, Run All e reajuste explícito. |
-| 10. Comunicação e publicação | D4: `05_preservacao_comunicacao/PCS5787_seminario_26_slides.pptx` e `.pdf`, `INDICE_OBJETOS.csv` e `MATRIZ_RASTREABILIDADE.csv`. Os 27 slides ocultos do original não são distribuídos; o seminário precede o aprofundamento SHAP/seleção. [Publicação v1.0.0](PUBLICATION.md) registra os três objetos públicos. |
+| 10. Comunicação e publicação | D4: `05_preservacao_comunicacao/PCS5787_seminario_26_slides.pptx` e `.pdf`, `INDICE_OBJETOS.csv` e `MATRIZ_RASTREABILIDADE.csv`. Os 27 slides ocultos do original não são distribuídos; o seminário precede o aprofundamento SHAP/seleção. [Publicação dos objetos digitais](PUBLICATION.md) registra os quatro DOIs públicos e seus hashes. |
 
 ## Leitura dos documentos históricos
 
@@ -30,4 +30,4 @@ Os README/REPORT de campanhas dentro do ZIP do notebook conservam 61 remissões 
 
 O código em `experiments/` conserva suas dependências históricas. [PREPARATION.md](PREPARATION.md) e [REPRODUCTION.md](REPRODUCTION.md) delimitam o que é portátil. Documentos históricos com caminhos do acervo permanecem nos depósitos arquivados; sua presença não exige esses caminhos para a validação pública.
 
-D4 complementa os três produtos existentes sem republicar seus datasets, modelos ou notebook. Cada componente mantém os créditos e condições de reutilização indicados em `FONTES_DIREITOS.md`. Sua publicação será direta após autorização, seguida de solicitação à comunidade [bigdatagroup](https://zenodo.org/communities/bigdatagroup/); aceitação depende da curadoria.
+D4 complementa os três produtos existentes sem republicar seus datasets, modelos ou notebook. Cada componente mantém os créditos e condições de reutilização indicados em `FONTES_DIREITOS.md`. Foi publicado diretamente em 03/12/2026 e depois submetido à comunidade [bigdatagroup](https://zenodo.org/communities/bigdatagroup/). Os quatro pedidos permanecem em `submitted` na conferência dessa data; o acesso público independe da aceitação pela curadoria.

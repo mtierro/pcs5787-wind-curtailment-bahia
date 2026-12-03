@@ -1,24 +1,26 @@
-# Publicação científica verificada — v1.0.0
+# Publicação dos objetos digitais — v1.0.0
 
-Os três registros foram publicados em **26/11/2026**, com acesso público. Os DOIs resolveram para as páginas corretas (HTTP 200). A publicação foi realizada nos mesmos registros e com os mesmos arquivos, hashes e metadados aprovados.
+Os três primeiros registros foram publicados em **26/11/2026**; o dossiê suplementar, em **03/12/2026**, após autorização do grupo. Os quatro DOIs resolveram para as páginas públicas corretas (HTTP 200) na conferência de 03/12/2026. A publicação utilizou os registros, arquivos, hashes e metadados aprovados.
 
 | Produto | DOI e registro público | Arquivos | Bytes |
 |---|---|---:|---:|
 | Dataset observacional | [10.5281/zenodo.24549469](https://doi.org/10.5281/zenodo.24549469) · [registro](https://zenodo.org/records/24549469) | 5 | 25701192 |
 | Dataset experimental | [10.5281/zenodo.24549473](https://doi.org/10.5281/zenodo.24549473) · [registro](https://zenodo.org/records/24549473) | 6 | 91018226 |
 | Software e notebook | [10.5281/zenodo.24549475](https://doi.org/10.5281/zenodo.24549475) · [registro](https://zenodo.org/records/24549475) | 6 | 113878740 |
+| Dossiê suplementar do ciclo de vida | [10.5281/zenodo.24789116](https://doi.org/10.5281/zenodo.24789116) · [registro](https://zenodo.org/records/24789116) | 2 | 40084660 |
 
 Os dois datasets usam ODbL 1.0 para a organização das bases derivadas e CC BY 4.0 para documentação original. O registro de software/notebook também declara MIT para o código próprio. Os registros explicitam que essas licenças correspondem a componentes distintos; os avisos e créditos de ONS, INMET, SIGA/ANEEL e dependências permanecem aplicáveis.
 
 ## Comunidade
 
-Os pedidos de inclusão na [Big Data Analytics Research Group of Escola Politécnica da Universidade de São Paulo](https://zenodo.org/communities/bigdatagroup/) foram enviados **depois** da publicação. Na conferência de 26/11/2026, os três pedidos estavam em `submitted`, pendentes de curadoria; isso não impede acesso aos registros e não equivale a aceitação na comunidade.
+Os pedidos de inclusão na [Big Data Analytics Research Group of Escola Politécnica da Universidade de São Paulo](https://zenodo.org/communities/bigdatagroup/) foram enviados **depois** da publicação. Na conferência de 03/12/2026, os quatro pedidos estavam em `submitted`, pendentes de curadoria; isso não impede acesso aos registros e não equivale a aceitação na comunidade.
 
 | Registro | Pedido de inclusão | Estado conferido |
 |---|---|---|
 | 24549469 | `06252eda-a1b5-4a80-bb31-f5711ba990fc` | `submitted` |
 | 24549473 | `e64e8395-1be7-4a80-91aa-b066d5da574d` | `submitted` |
 | 24549475 | `cc09fe94-6cba-4939-ae58-a8f14539649d` | `submitted` |
+| 24789116 | `2913d7b4-5c95-41b7-a331-8f2d7bfd9bff` | `submitted` |
 
 ## Identidade do software e notebook
 
@@ -30,7 +32,7 @@ Os pedidos de inclusão na [Big Data Analytics Research Group of Escola Politéc
 
 ## Verificação pública independente
 
-Os **17 arquivos Zenodo, totalizando 230.598.158 bytes**, foram baixados sem autenticação e todos os hashes coincidiram com a conferência anterior à publicação. Além disso, uma clonagem independente da tag obteve os datasets usando `pcs5787.obtain_data` pela interface pública, conferiu seus manifestos e passou nos **11 testes existentes**, incluindo reconstrução dos 51 atributos, alinhamento SHAP, contratos científicos e inferência dos 24 modelos H2. Não houve retreinamento ou novos experimentos.
+Na publicação dos três primeiros registros, os **17 arquivos Zenodo, totalizando 230.598.158 bytes**, foram baixados sem autenticação e todos os hashes coincidiram com a conferência anterior à publicação. Além disso, uma clonagem independente da tag obteve os datasets usando `pcs5787.obtain_data` pela interface pública, conferiu seus manifestos e passou nos **11 testes existentes**, incluindo reconstrução dos 51 atributos, alinhamento SHAP, contratos científicos e inferência dos 24 modelos H2. Não houve retreinamento ou novos experimentos.
 
 Ambiente: Python 3.11.17; NumPy 2.4.6; pandas 3.0.6; scikit-learn 1.9.1; LightGBM 4.7.0; PyArrow 26.0.0. Aquisição e extração: 123,716 s; processo dos testes: 17,911 s; recálculo de métricas: 0,864 s; pico observado do ensaio: aproximadamente 1,68 GiB.
 
@@ -66,6 +68,8 @@ A execução integral de 102 células e 44 testes do notebook foi validada antes
 | Software e notebook | `SOURCE_MANIFEST.json` | 967 | `fd77389cb224ddd70947917766922f8bc966e8a266d46e84922e32c52c63ea3f` |
 | Software e notebook | `SHA256SUMS.txt` | 454 | `8e1f1d516c274a9d02ab4115471d9185ef01de778ee69b0f4406cb7a65c83331` |
 | Software e notebook | `PCS5787_Notebook_H2_Resultados_Reforcados_20261125.zip` | 110603421 | `3d628576f77e1f39d7e12ac969d12091952d9de46d33363de2ffcbba518809e8` |
+| Dossiê suplementar | `PCS5787_Dossie_Suplementar_v1.0.0_26_Slides_20261203.zip` | 40084537 | `807748f73bee7669e5905f5f8774dc3cc22e463efc0c4e9235d25ab697df1243` |
+| Dossiê suplementar | `SHA256SUMS.txt` | 123 | `e0c9e14ed4c67ff1cd946290e76bb49e3cfc7f658a1add5f7e0a28deeeb486d4` |
 
 ## Reproduzir e citar
 
@@ -84,9 +88,14 @@ Cite o software e os datasets efetivamente utilizados. Autores de cada produto: 
 * Matheus T. de Paula; Pedro A. M. A. Filho; Robert Caetano. (2026). *Integrated Wind Curtailment and Meteorological Data for Bahia, Brazil (2022–2026)* (Version 1.0.0) [Dataset]. Zenodo. [https://doi.org/10.5281/zenodo.24549469](https://doi.org/10.5281/zenodo.24549469).
 * Matheus T. de Paula; Pedro A. M. A. Filho; Robert Caetano. (2026). *Reproducible Machine Learning Experiments for Wind Curtailment Prediction in Bahia, Brazil* (Version 1.0.0) [Dataset]. Zenodo. [https://doi.org/10.5281/zenodo.24549473](https://doi.org/10.5281/zenodo.24549473).
 * Matheus T. de Paula; Pedro A. M. A. Filho; Robert Caetano. (2026). *Wind Curtailment Prediction in Bahia: Reproducible Software and Approved Scientific Notebook* (Version 1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.24549475](https://doi.org/10.5281/zenodo.24549475).
+* Matheus T. de Paula; Pedro A. M. A. Filho; Robert Caetano. (2026). *Wind Curtailment in Bahia: Data Lifecycle Documentation and Supplementary Digital Research Objects* (Version 1.0.0) [Materiais suplementares de pesquisa]. Zenodo. [https://doi.org/10.5281/zenodo.24789116](https://doi.org/10.5281/zenodo.24789116).
 
 Use [CITATION.cff](../CITATION.cff) para o software. Os registros preservam relações explícitas entre produtos: o Dataset 2 requer o Dataset 1, e os produtos se relacionam como suplementos. O crédito aos autores dos produtos não substitui a atribuição às três instituições de origem. Não há DOI de artigo associado nesta entrega.
 
-## Rascunho suplementar — 03/12/2026
+## Dossiê suplementar publicado — 03/12/2026
 
-O quarto registro, DOI reservado `10.5281/zenodo.24789116`, documenta as etapas anteriores e a comunicação da pesquisa; consulte o [índice dos objetos digitais](DIGITAL_OBJECTS.md). Permanece não publicado. Após autorização, a publicação será direta, seguida de solicitação à comunidade; não há submissão nem aceitação presumida para esse rascunho. Os três depósitos existentes e a release v1.0.0 não foram alterados.
+O quarto registro, [10.5281/zenodo.24789116](https://doi.org/10.5281/zenodo.24789116), documenta planejamento, aquisição, proveniência, preparação, integração, EDA e comunicação; consulte o [índice dos objetos digitais](DIGITAL_OBJECTS.md). O PPTX derivado contém 26 slides visíveis, e o PDF correspondente tem 26 páginas. O registro mantém relações `isSupplementTo` com os três depósitos anteriores.
+
+Os dois arquivos foram baixados novamente sem autenticação após a publicação: tamanhos e SHA-256 coincidiram integralmente com os aprovados; o ZIP passou no CRC e nos 41 hashes do manifesto interno. Autores, afiliações, metadados e direitos foram preservados. CC BY 4.0 aplica-se à documentação original e ao conteúdo autoral dos slides, ODbL 1.0 à organização das bases derivadas e MIT ao script original; os materiais de terceiros conservam seus créditos e condições em `FONTES_DIREITOS.md`.
+
+As notas de preparação preservadas no pacote e nos metadados retratam a etapa de rascunho; o estado atual do registro é publicado. A solicitação à comunidade foi enviada depois da publicação e aguarda curadoria. Os três depósitos anteriores, a release v1.0.0, o notebook, os datasets e os resultados científicos permaneceram intactos. Não houve novos experimentos ou alterações no artigo.

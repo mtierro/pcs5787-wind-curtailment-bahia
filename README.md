@@ -8,7 +8,7 @@ Matheus T. de Paula; Pedro A. M. A. Filho; Robert Caetano.
 
 [Reprodução](docs/REPRODUCTION.md) · [Dados](docs/DATA.md) · [Objetos digitais e ciclo de vida](docs/DIGITAL_OBJECTS.md) · [Protocolos](docs/PROTOCOLS.md) · [Publicação verificada](docs/PUBLICATION.md) · [Fontes e direitos](NOTICE.md) · [Citação](CITATION.cff)
 
-Produtos publicados no Zenodo, versão **1.0.0**: [base observacional](https://doi.org/10.5281/zenodo.24549469), [atributos e experimentos](https://doi.org/10.5281/zenodo.24549473) e [software e notebook aprovado](https://doi.org/10.5281/zenodo.24549475). O código arquivado corresponde à [release v1.0.0](https://github.com/mtierro/pcs5787-wind-curtailment-bahia/releases/tag/v1.0.0), commit `633b50dfdbcd900c6c3481ad96517bc1b1e44b94`; atualizações posteriores da documentação em `main` não alteram essa versão.
+Produtos publicados no Zenodo, versão **1.0.0**: [base observacional](https://doi.org/10.5281/zenodo.24549469), [atributos e experimentos](https://doi.org/10.5281/zenodo.24549473), [software e notebook aprovado](https://doi.org/10.5281/zenodo.24549475) e [dossiê suplementar do ciclo de vida](https://doi.org/10.5281/zenodo.24789116). O código arquivado corresponde à [release v1.0.0](https://github.com/mtierro/pcs5787-wind-curtailment-bahia/releases/tag/v1.0.0), commit `633b50dfdbcd900c6c3481ad96517bc1b1e44b94`; atualizações posteriores da documentação em `main` não alteram essa versão.
 
 ## Perguntas e resultados
 
@@ -73,4 +73,4 @@ Os scripts históricos de campanhas são referência metodológica e exigem a or
 
 Inferência e validação cabem em estação Linux com 4 núcleos e memória recomendada de 8 GB; o notebook previamente mediu pico inferior a 3 GB. Não é necessária GPU. Reserve espaço para dados, ambiente e extrações independentes. Cobertura/representatividade meteorológica, snapshot geográfico retrospectivo, latências assumidas, mudança de distribuição e sete blocos na sensibilidade 672h limitam a generalização.
 
-Código próprio MIT; documentação original CC BY 4.0; organização das bases derivadas ODbL 1.0, com avisos de fontes preservados. ONS, INMET e SIGA/ANEEL devem receber crédito. [CITATION.cff](CITATION.cff) identifica os autores e a versão arquivada; os três DOIs publicados e instruções de citação estão em [docs/DATA.md](docs/DATA.md) e [docs/PUBLICATION.md](docs/PUBLICATION.md).
+Código próprio MIT; documentação original CC BY 4.0; organização das bases derivadas ODbL 1.0, com avisos de fontes preservados. ONS, INMET e SIGA/ANEEL devem receber crédito. [CITATION.cff](CITATION.cff) identifica os autores e a versão arquivada; os quatro DOIs publicados e instruções de citação estão em [docs/DATA.md](docs/DATA.md) e [docs/PUBLICATION.md](docs/PUBLICATION.md).
