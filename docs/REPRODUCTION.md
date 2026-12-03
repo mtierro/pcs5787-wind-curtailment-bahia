@@ -16,3 +16,15 @@ python -m pcs5787.retrain_h2 --data-root data --output run_outputs/retrained_h2
 Os módulos históricos `v2`, `v3` e scripts `experiments/` conservam o código científico e os caminhos relativos do acervo original. Não são todos executáveis diretamente na árvore pública: alguns leem caches, V2 integral de 177 colunas ou raízes `reports/`. Consulte seus arquivos de proveniência. A reprodução central portátil usa as interfaces acima. Aquisição nacional e todas as campanhas históricas não são um fluxo integral certificado por esta distribuição. Não baixar portais atuais como substituição silenciosa do snapshot.
 
 A instalação de dependências pode usar rede. Após obtidos os arquivos e instaladas as dependências, inferência, métricas e notebook executam offline. Não carregar modelos joblib de origem não confiável; confira manifestos primeiro.
+
+## Conferência sem treinamento e execução integral
+
+Para conferir os objetos publicados sem ajustar modelos, obtenha os dois datasets conforme [DATA.md](DATA.md), execute `release_tools validate`, `release_tools metrics`, a suíte `unittest` de `tests/` e `retrain_h2 --dry-run`. No pacote autossuficiente do notebook, `codigo/verificar_pacote.py` confere o manifesto e `unittest discover -s codigo -p 'testar*.py'` verifica insumos e resultados persistidos. Esses comandos não equivalem à execução integral do notebook.
+
+O comando `codigo/executar.py` do README e a opção **Run All** executam também ajustes didáticos de classificadores, transformações e seleção interna. Use-os quando esse escopo for desejado. A execução integral registrada antes da publicação é uma evidência histórica datada; a conferência posterior por hashes e testes não representa um novo Run All.
+
+## Dependências auxiliares históricas
+
+O ambiente mínimo de `requirements/reproduction.txt` atende às interfaces portáteis e à suíte pública `unittest`. Ele não inclui `tinydb`, necessário para importar o módulo histórico `pcs5787.catalog`, nem `pytest`, utilizado por suítes de campanhas históricas. O notebook autossuficiente já inclui sua cópia de TinyDB e a respectiva licença. Instalar esses auxiliares no clone não fornece os caches, tabelas ou diretórios do acervo exigidos pelas campanhas; sua execução completa permanece fora do escopo portátil certificado.
+
+O recálculo nativo das contribuições TreeSHAP dos modelos LightGBM usa `predict(..., pred_contrib=True)`; não exige o pacote externo `shap`. Os arquivos de dependências e a release arquivada permanecem como publicados.

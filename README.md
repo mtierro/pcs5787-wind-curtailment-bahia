@@ -61,7 +61,7 @@ python -B codigo/executar.py --root . --progresso
 python -B -m unittest discover -s codigo -p 'testar*.py' -v
 ```
 
-São 102 células de código e 44 testes. O notebook usa dados/resultados persistidos para reconstruir tabelas, figuras e demonstrações; não retreina todas as campanhas. A seção didática sobre intensidade permanece, sem integrar o escopo central dos datasets experimentais.
+São 102 células de código e 44 testes. O notebook usa dados/resultados persistidos para reconstruir tabelas, figuras e demonstrações; sua execução integral também inclui ajustes didáticos de modelos e seleção interna, sem retreinar todas as campanhas. Para a conferência sem treinamento, execute o verificador do pacote e a suíte de testes, conforme [os escopos de reprodução](docs/REPRODUCTION.md). A seção didática sobre intensidade permanece, sem integrar o escopo central dos datasets experimentais.
 
 ## Organização
 
